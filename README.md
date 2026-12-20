@@ -12,7 +12,7 @@
 
 ---
 
-Downloading an app takes seconds. Figuring out where to start can take longer.
+A new user opens your app and wants to finish one task. Guided UI helps your coding agent build a walkthrough that takes them from the first real action to the result they came for.
 
 Guided UI is an [Agent Skill](https://agentskills.io/specification) that helps you build walkthroughs into your product. Whether you’re working on a web app, mobile app, desktop tool, or browser extension, the guide uses your existing components, styles, and controls. Users can find their way around and learn a real task as they do it.
 
@@ -29,6 +29,12 @@ Guided UI is an [Agent Skill](https://agentskills.io/specification) that helps y
 - **Fits your interface.** Use the app’s own components, wording, and design. Highlight the actual control the learner needs.
 - **Teaches by doing.** Let learners take the action and see the result in the app. Keep their work available if they need to retry.
 - **Lets people go at their own pace.** Give learners a clear way to start, leave, or revisit a guide.
+
+## Example workflow
+
+For a first-report walkthrough, the agent starts from the Reports screen and uses the app’s existing help button, labels, and components. The learner opens the real form, fills it in, and saves the report. The guide advances when the app confirms the save. If saving fails, the learner can retry with their draft intact.
+
+The same approach fits a browser extension’s popup or side panel, a mobile setup flow, or a desktop tool’s import dialog. Name the screen, the audience, and what completion looks like. For an existing guide, describe where users get stuck so the agent can reproduce that step and check the fix from the guide’s own launcher.
 
 ## Install
 
@@ -56,3 +62,5 @@ Name **Guided UI** in your prompt or choose it from your agent’s skill selecto
 Made by **Eng. Ahmed Samir** · [@ahmed-samir-alayan](https://github.com/ahmed-samir-alayan).
 
 Licensed under the [MIT License](LICENSE).
+
+If it improves your workflow, a GitHub star helps others discover it.
