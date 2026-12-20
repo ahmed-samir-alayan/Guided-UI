@@ -47,4 +47,12 @@ Verify that an error leaves the draft available and success advances once.
 
 Name **Guided UI** in your prompt or choose it from your agent’s skill selector. [More example prompts](examples/README.md) cover orientation, a deep tour, and an existing-guide review.
 
-Licensed under [MIT](LICENSE).
+## Guided family
+
+[Guided Build](https://github.com/ahmed-samir-alayan/Guided-Build) · [Guided Decisions](https://github.com/ahmed-samir-alayan/Guided-Decisions)
+
+## Author and license
+
+Made by **Eng. Ahmed Samir** · [@ahmed-samir-alayan](https://github.com/ahmed-samir-alayan).
+
+Licensed under the [MIT License](LICENSE).

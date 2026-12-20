@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Apply the Ivory & Sun Gold family banner and clarify author and family links.
+
 ## 0.1.0
 
 - Overview, task walkthrough, and deep tour guidance for web apps and browser extensions.
