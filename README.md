@@ -1,3 +1,5 @@
+> **Guided UI has moved to [Guided](https://github.com/ahmed-samir-alayan/Guided/blob/main/docs/guided-ui/README.md).** Find current installation instructions and updates there.
+
 <p align="center">
   <a href="docs/assets/cover.png"><img src="docs/assets/cover.webp" alt="Guided UI. From first step to done. A skill by Eng. Ahmed Samir." width="100%"></a>
 </p>
